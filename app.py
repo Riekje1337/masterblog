@@ -66,11 +66,11 @@ def update(post_id):
         author = request.form.get('author')
         content = request.form.get('content')
         new_post = {
-            "id": post.id,
+            "id": post['id'],
             "title": title,
             "author": author,
             "content": content,
-            "likes": post.likes,
+            "likes": post['likes'],
         }
         with open("static/data.json", "r+") as file, open("static/temp.json", "w+") as new_file:
             data = json.load(file)

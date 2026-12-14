@@ -1,4 +1,16 @@
 [
-    {"id": 1, "author": "John Doe", "title": "First Post", "content": "This is my first post.", "likes":  0},
-    {"id": 2, "author": "Jane Doe", "title": "Second Post", "content": "This is another post.", "likes":  0}
+    {
+        "author": "John Doe fk",
+        "content": "This is my first post.",
+        "id": 1,
+        "likes": 2,
+        "title": "First Post"
+    },
+    {
+        "author": "Jane Doe",
+        "content": "This is another post.",
+        "id": 2,
+        "likes": 0,
+        "title": "Second Post"
+    }
 ]
